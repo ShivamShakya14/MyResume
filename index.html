@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shivam Shakya – CV</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&family=Raleway:wght@400;600;700&display=swap');
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'Lato', sans-serif;
+    font-size: 11.5px;
+    line-height: 1.55;
+    color: #1a1a2e;
+    background: #6a0dad;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 28px 16px;
+  }
+
+  .page {
+    background: #fff;
+    width: 860px;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 8px 40px rgba(0,0,0,0.22);
+  }
+
+  /* ── TOP HEADER ── */
+  .header {
+    padding: 30px 36px 22px;
+    display: flex;
+    align-items: flex-start;
+    gap: 24px;
+    border-bottom: 2.5px solid #f0f0f0;
+  }
+  .photo-placeholder {
+    width: 82px;
+    height: 82px;
+    border-radius: 50%;
+    background: #e8e0f7;
+    border: 2.5px solid #7b2fd4;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    color: #7b2fd4;
+    font-weight: 700;
+    font-family: 'Raleway', sans-serif;
+  }
+  .header-text { flex: 1; }
+  .header-name {
+    font-family: 'Raleway', sans-serif;
+    font-size: 26px;
+    font-weight: 700;
+    color: #0f0f1a;
+    letter-spacing: 0.5px;
+    line-height: 1.15;
+  }
+  .header-title {
+    font-size: 12px;
+    font-weight: 600;
+    color: #7b2fd4;
+    letter-spacing: 0.5px;
+    margin-top: 3px;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+  }
+  .contact-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 20px;
+    font-size: 10.5px;
+    color: #444;
+  }
+  .contact-item { display: flex; align-items: center; gap: 5px; }
+  .contact-item strong { color: #1a1a2e; font-weight: 700; }
+
+  /* ── TWO COLUMN BODY ── */
+  .body {
+    display: grid;
+    grid-template-columns: 260px 1fr;
+  }
+
+  /* ── LEFT COLUMN ── */
+  .left {
+    background: #faf8ff;
+    padding: 24px 22px;
+    border-right: 2px solid #f0ece8;
+  }
+
+  /* ── RIGHT COLUMN ── */
+  .right {
+    padding: 24px 28px;
+  }
+
+  /* ── SECTION TITLES ── */
+  .section { margin-bottom: 20px; }
+  .section-title {
+    font-family: 'Raleway', sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    color: #7b2fd4;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+    padding-bottom: 4px;
+    border-bottom: 1.5px solid #d5c7f0;
+  }
+
+  /* ── PROFESSIONAL SUMMARY ── */
+  .summary p {
+    font-size: 11px;
+    color: #333;
+    margin-bottom: 6px;
+    line-height: 1.6;
+  }
+  .stack-line {
+    margin-top: 7px;
+    font-size: 10.5px;
+    color: #444;
+  }
+  .stack-line strong { color: #1a1a2e; }
+
+  /* ── WORK EXPERIENCE ── */
+  .job { margin-bottom: 16px; }
+  .job-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-bottom: 1px;
+  }
+  .job-title {
+    font-family: 'Raleway', sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    color: #7b2fd4;
+  }
+  .job-dates {
+    font-size: 10px;
+    color: #888;
+    white-space: nowrap;
+    font-weight: 600;
+  }
+  .job-company {
+    font-size: 11px;
+    font-weight: 700;
+    color: #1a1a2e;
+    margin-bottom: 1px;
+  }
+  .job-meta {
+    font-size: 10px;
+    color: #777;
+    margin-bottom: 4px;
+  }
+  .tech-stack {
+    font-size: 10px;
+    color: #555;
+    margin-bottom: 5px;
+  }
+  .tech-stack strong { color: #1a1a2e; }
+  .bullets { padding-left: 13px; }
+  .bullets li {
+    font-size: 10.8px;
+    color: #333;
+    margin-bottom: 3px;
+    line-height: 1.55;
+  }
+
+  /* ── LEFT COLUMN BLOCKS ── */
+  .info-block { margin-bottom: 18px; }
+  .info-block-title {
+    font-family: 'Raleway', sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    color: #7b2fd4;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 7px;
+    padding-bottom: 4px;
+    border-bottom: 1.5px solid #d5c7f0;
+  }
+  .skill-group { margin-bottom: 8px; }
+  .skill-group-label {
+    font-size: 10.5px;
+    font-weight: 700;
+    color: #1a1a2e;
+    margin-bottom: 3px;
+  }
+  .skill-group p {
+    font-size: 10.5px;
+    color: #444;
+    line-height: 1.55;
+  }
+
+  .edu-item { margin-bottom: 11px; }
+  .edu-degree {
+    font-size: 11px;
+    font-weight: 700;
+    color: #1a1a2e;
+    line-height: 1.4;
+  }
+  .edu-school {
+    font-size: 10.5px;
+    color: #555;
+  }
+  .edu-dates {
+    font-size: 10px;
+    color: #888;
+    font-weight: 600;
+  }
+  .edu-grade {
+    font-size: 10px;
+    color: #7b2fd4;
+    font-weight: 600;
+  }
+
+  .cert-item {
+    font-size: 10.5px;
+    color: #333;
+    margin-bottom: 4px;
+    line-height: 1.45;
+  }
+  .cert-item::before { content: "▪ "; color: #7b2fd4; }
+
+  .award-item {
+    font-size: 10.5px;
+    color: #333;
+    margin-bottom: 4px;
+  }
+  .award-item::before { content: "🏆 "; }
+
+  .lang-item {
+    display: flex;
+    justify-content: space-between;
+    font-size: 10.5px;
+    color: #333;
+    margin-bottom: 3px;
+  }
+  .lang-level { color: #7b2fd4; font-weight: 600; }
+
+  .interest-item {
+    font-size: 10.5px;
+    color: #333;
+    margin-bottom: 3px;
+  }
+  .interest-item::before { content: "→ "; color: #7b2fd4; font-weight: 700; }
+
+  .divider {
+    border: none;
+    border-top: 1px solid #ebe6f7;
+    margin: 14px 0;
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <!-- HEADER -->
+  <div class="header">
+    <div class="photo-placeholder">SS</div>
+    <div class="header-text">
+      <div class="header-name">Shivam Shakya</div>
+      <div class="header-title">SAP BTP Consultant · SAP Integration Developer · Production Support Engineer</div>
+      <div class="contact-row">
+        <div class="contact-item"><strong>📍</strong> Gurugram, India</div>
+        <div class="contact-item"><strong>✉</strong> Shivam0214Shakya@gmail.com</div>
+        <div class="contact-item"><strong>📞</strong> +91 6395263422</div>
+        <div class="contact-item"><strong>LinkedIn:</strong> linkedin.com/in/shivamshakya14</div>
+        <div class="contact-item"><strong>Portfolio:</strong><a href="https://shivamshakya14.github.io/MyPortfolio/">Portfolio.ShivamShakya</a></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TWO-COLUMN BODY -->
+  <div class="body">
+
+    <!-- LEFT -->
+    <div class="left">
+
+      <!-- EDUCATION -->
+      <div class="info-block">
+        <div class="info-block-title">Education</div>
+        <div class="edu-item">
+          <div class="edu-degree">M.Sc. Information Technology</div>
+          <div class="edu-school">Lovely Professional University, India</div>
+          <div class="edu-dates">2021 – 2023</div>
+          <div class="edu-grade">CGPA: 8.3 / 10</div>
+        </div>
+        <div class="edu-item">
+          <div class="edu-degree">B.Sc. Physics &amp; Mathematics</div>
+          <div class="edu-school">CSJMU Kanpur University, India</div>
+          <div class="edu-dates">2017 – 2020</div>
+        </div>
+      </div>
+
+      <!-- TECHNICAL SKILLS -->
+      <div class="info-block">
+        <div class="info-block-title">Technical Skills</div>
+        <div class="skill-group">
+          <div class="skill-group-label">Integration Platforms</div>
+          <p>SAP CPI · SAP API Management · MuleSoft · Boomi · SAP BTP</p>
+        </div>
+        <div class="skill-group">
+          <div class="skill-group-label">Languages</div>
+          <p>Python · Java · SQL</p>
+        </div>
+        <div class="skill-group">
+          <div class="skill-group-label">Cloud & Platforms</div>
+          <p>Azure Blob Storage · Salesforce · SAP BTP</p>
+        </div>
+        <div class="skill-group">
+          <div class="skill-group-label">Protocols & APIs</div>
+          <p>REST · SOAP · SFTP · TCP/IP</p>
+        </div>
+        <div class="skill-group">
+          <div class="skill-group-label">Tools & DevOps</div>
+          <p>Postman · INT4 Shield · JIRA · Git · Linux · Flask</p>
+        </div>
+      </div>
+
+      <!-- CERTIFICATIONS -->
+      <div class="info-block">
+        <div class="info-block-title">Certifications</div>
+        <div class="cert-item">SAP Certified Development Associate – ABAP with SAP NetWeaver 7.50 (2024)</div>
+        <div class="cert-item">SAP Generative AI Developer – Accenture / SAP</div>
+        <div class="cert-item">Reinvention with Agentic AI – SAP</div>
+        <div class="cert-item">Google Data Analytics Professional Certificate</div>
+      </div>
+
+      <!-- AWARDS -->
+      <div class="info-block">
+        <div class="info-block-title">Awards</div>
+        <div class="award-item">ACE Award – Accenture, 2024</div>
+        <div class="award-item">Client Award for Exceptional Performance – 2024</div>
+      </div>
+
+      <!-- LANGUAGES -->
+      <div class="info-block">
+        <div class="info-block-title">Languages</div>
+        <div class="lang-item"><span>Hindi</span><span class="lang-level">Native</span></div>
+        <div class="lang-item"><span>English</span><span class="lang-level">Professional</span></div>
+      </div>
+
+      <!-- INTERESTS -->
+      <div class="info-block">
+        <div class="info-block-title">Personal Interests</div>
+        <div class="interest-item">Building open-source automation frameworks for enterprise integration</div>
+        <div class="interest-item">Exploring AI-driven process optimization in large-scale systems</div>
+        <div class="interest-item">Mentoring peers in SAP integration and Python automation</div>
+      </div>
+
+    </div>
+
+    <!-- RIGHT -->
+    <div class="right">
+
+      <!-- PROFESSIONAL SUMMARY -->
+      <div class="section summary">
+        <div class="section-title">Professional Summary</div>
+        <p>Results-driven SAP BTP professional with over 2.5 years of enterprise integration experience at Accenture, specialising in SAP CPI development, production support, and large-scale platform migrations. Proven track record of reducing manual effort by up to 70% through Python-based automation and achieving 95%+ defect detection before production go-live.</p>
+        <p>Recognised with the Accenture ACE Award and a Client Exceptional Performance Award for delivering high-impact integration solutions across Salesforce, Azure, and SAP ecosystems. Passionate about building automation tools, coaching peers, and driving continuous improvement in enterprise environments.</p>
+        <div class="stack-line"><strong>Primary Stack:</strong> SAP BTP · SAP CPI · SAP API Management · Python · Azure · Salesforce · REST / SOAP</div>
+      </div>
+
+      <!-- WORK EXPERIENCE -->
+      <div class="section">
+        <div class="section-title">Work Experience</div>
+
+        <div class="job">
+          <div class="job-header">
+            <div class="job-title">Associate Software Engineer – SAP BTP Practice</div>
+            <div class="job-dates">Oct 2023 – Present</div>
+          </div>
+          <div class="job-company">Accenture</div>
+          <div class="job-meta">Gurugram, India · Global professional services firm specialising in digital, cloud, and security solutions</div>
+          <div class="tech-stack"><strong>Tech Stack:</strong> SAP BTP · SAP CPI · SAP API Management · Python · Azure · Salesforce · REST · SOAP · SFTP · INT4 Shield · JIRA · Git · Linux</div>
+
+          <p style="font-size:10.5px;font-weight:700;color:#1a1a2e;margin-bottom:3px;">Production Support</p>
+          <ul class="bullets">
+            <li>Decreased repeat incidents by 30% by performing detailed root-cause analyses and implementing systemic preventive measures across L1/L2 workflows.</li>
+            <li>Improved enterprise SLA compliance by proactively monitoring iFlow execution and flagging anomalies before they caused business impact.</li>
+            <li>Reduced average incident resolution time by streamlining cross-functional coordination and escalation protocols during critical outages.</li>
+          </ul>
+
+          <p style="font-size:10.5px;font-weight:700;color:#1a1a2e;margin:7px 0 3px;">SAP CPI Development & Integration</p>
+          <ul class="bullets">
+            <li>Delivered 10+ SAP CPI iFlows across hybrid integration scenarios involving REST, SOAP, SFTP, and cloud connectors, improving reliability and maintainability.</li>
+            <li>Ensured zero data loss during MuleSoft → SAP CPI and Boomi → SAP CPI migration testing by validating full payload equivalence at each migration stage.</li>
+            <li>Enhanced integration performance by refactoring legacy iFlows, reducing runtime errors and improving long-term scalability.</li>
+          </ul>
+
+          <p style="font-size:10.5px;font-weight:700;color:#1a1a2e;margin:7px 0 3px;">Testing & Quality Assurance</p>
+          <ul class="bullets">
+            <li>Achieved 95%+ defect detection rate before production by leading System Integration Testing (SIT) and regression testing cycles for enterprise clients.</li>
+            <li>Reduced post-go-live defects by validating complex business flows spanning Salesforce, Azure Blob Storage, and SAP CPI end-to-end.</li>
+            <li>Accelerated test execution by leveraging INT4 Shield for automated regression validation across integration environments.</li>
+          </ul>
+
+          <p style="font-size:10.5px;font-weight:700;color:#1a1a2e;margin:7px 0 3px;">Automation & Innovation</p>
+          <ul class="bullets">
+            <li>Reduced manual validation effort by 60–70% by developing a Python-based payload comparison framework for MuleSoft → CPI migration testing.</li>
+            <li>Increased automated test coverage by 40% by building a rule-based qTest case generator, eliminating repetitive manual test authoring.</li>
+            <li>Accelerated baseline testing by engineering a payload generation tool that replicates MuleSoft DataWeave logic in Python for accurate CPI comparison.</li>
+          </ul>
+        </div>
+
+        <hr class="divider">
+
+        <!-- KEY PROJECTS -->
+        <div class="section-title" style="margin-top:4px;">Key Projects</div>
+        <div class="job">
+          <div class="job-header">
+            <div class="job-title" style="color:#1a1a2e;font-size:11px;">SAP CPI Migration Testing Framework</div>
+          </div>
+          <p style="font-size:10.5px;color:#444;">Automated payload comparison engine for MuleSoft → CPI migrations; improved accuracy and reduced validation effort by 70%.</p>
+        </div>
+        <div class="job">
+          <div class="job-header">
+            <div class="job-title" style="color:#1a1a2e;font-size:11px;">Automated qTest Case Generator</div>
+          </div>
+          <p style="font-size:10.5px;color:#444;">Rule-based engine for structured test case generation in qTest; cut manual authoring effort by 40%.</p>
+        </div>
+        <div class="job">
+          <div class="job-header">
+            <div class="job-title" style="color:#1a1a2e;font-size:11px;">Personal Cloud & Remote File Management Platform</div>
+          </div>
+          <p style="font-size:10.5px;color:#444;">Flask-based secure file platform enabling encrypted remote file access without requiring a VPN, demonstrating applied Python and cloud skills beyond day-to-day role.</p>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+</div>
+</body>
+</html>
